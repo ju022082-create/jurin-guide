@@ -33,8 +33,7 @@ Data: 한국주식데이터 (aikstockdata.com) — underlying source: Financial 
 2. In Vercel choose Add New → Project → import the repository. Select Other / static site, root directory `./`; leave build and output settings at defaults (no build command).
 3. Deploy and verify the public URL opens and loads all sections.
 
-Deployment URL: **Not deployed yet — replace this line with the verified Vercel URL after deployment.**
-
+Deployment URL: https://jurin-guide.vercel.app/
 ## Project structure
 - `index.html`, `style.css`, `app.js`: user interface and chart rendering
 - `analysis.js`: deterministic stock conditions, statistics, and OHLCV normalization
@@ -45,4 +44,4 @@ Deployment URL: **Not deployed yet — replace this line with the verified Verce
 ### Optional offline preview
 Run `python scripts/build_preview.py` to generate a self-contained HTML file one folder above the project; it can be opened directly without a local web server. Use the original project folder for GitHub/Vercel deployment.
 
-Optional browser smoke test: with a local HTTP server at port 8765, run `python tests/browser_smoke.py` (requires Python Playwright and a Chromium installation). Set `JURIN_CHROMIUM` to an alternative browser executable if needed. Desktop/mobile navigation, data loading, conditional results, case filters, quiz and responsive overflow were tested locally. Public deployment remains to be verified.
+Optional browser smoke test: with a local HTTP server at port 8765, run `python tests/browser_smoke.py` (requires Python Playwright and a Chromium installation). Set `JURIN_CHROMIUM` to an alternative browser executable if needed. Desktop/mobile navigation, data loading, conditional results, case filters, quiz and responsive overflow were tested locally. 
